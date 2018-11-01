@@ -5,3 +5,13 @@ How To Make a release
 * 3 - Change the boost version used when building the manylinux wheels (file ```install_docker.sh```) to the exact version used by the pygmo PyPi package. (You can check this in the pagmo2 github pages browsing the code of the corresponding release and checking the file ```install_docker.sh``` there).
 * 4 - Commit those changes (without marking it as a [skip ci], although tempting).
 * 5 - Create a new release form the github release page of the project ```pagmo_plugins_non_free```
+
+How to create a snopt7_c.so using the github repo 
+=================================================
+
+You need to checkout the version 
+
+```
+git checkout 0331b091020b4fb4e8804396533f61fa85496991
+```
+as they later changed API (apparently)
